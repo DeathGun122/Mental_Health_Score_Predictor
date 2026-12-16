@@ -13,22 +13,24 @@ We use `Student_Social_Media_And_Mental_Health_Impact.csv`, containing **5,000 s
 We will preprocess categorical variables and missing values, scale numeric features as needed, and train regression models (e.g., linear regression, random forests, gradient boosting). Performance will be evaluated with RMSE and R² against a baseline. The deliverable is a trained predictor of mental health score from student habits and lifestyle data.
 
 ## Tech Stack
-Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Scipy, Scikit-learn, Pydantic, FastAPI, HTML, CSS, JavaScript
+Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, FastAPI, Pydantic, HTML, CSS, JavaScript
 
 ## Project Steps
-* Data cleaning and preprocessing
-* Exploratory data analysis
-* Feature engineering
-* Model training and evaluation
-* Model validation and tuning
-* Model deployment
-* Data validation and monitoring
-* Data pipeline automation
-* Model monitoring and maintenance
-* Web interface development
-* Deployment to cloud platform
-* Documentation and reporting
-* Testing and quality assurance
+* Importing Libraries and Loading Dataset
+* Data Overview and Basic Statistics
+* Exploratory Data Analysis (EDA)
+* Data cleaning
+* Handling Missing and Null Values, Outliers and Skewed Data
+* Feature Engineering
+* Data preprocessing and pipelining with ColumnTransformer
+* Log transformation and standard scaling of Numeric Features
+* Ordinal and Nominal encoding of Categorical Features
+* Splitting Data into Training and Testing Sets
+* Building ML Pipelines to preprocess, train data and make predictions
+* Making a base linear regression model to compare with random forest model
+* Hyperparameter tuning of Random Forest using RandomizedSearchCV
+* Model evaluation, comparison and saving
+* 
 
 ## Project Duration
 16.12.2026 - Present
