@@ -30,7 +30,10 @@ Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Fast
 * Making a base linear regression model to compare with random forest model
 * Hyperparameter tuning of Random Forest using RandomizedSearchCV
 * Model evaluation, comparison and saving
-* 
+* Creating Model API as backend using FastAPI
+* Validating Data using Pydantic
+* Creating Frontend using HTML, CSS, JavaScript
+* Deploying Model API and Frontend
 
 ## Project Duration
 16.12.2026 - Present
