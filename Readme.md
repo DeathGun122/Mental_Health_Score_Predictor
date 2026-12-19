@@ -36,4 +36,4 @@ Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Fast
 * Deploying Model API and Frontend
 
 ## Project Duration
-16.12.2026 - Present
+16.12.2026 - 19.12.2026
